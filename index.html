@@ -89,7 +89,13 @@ h3{font:800 18px var(--f);margin:0 0 4px}
 footer{color:var(--mute);font-size:14px;padding:34px 0 54px;margin-top:46px;border-top:3px dashed var(--line);display:grid;gap:6px}
 code{font:13.5px var(--m);background:var(--card-2);border-radius:7px;padding:1px 6px}
 @media print{.bar,.tbtn,.stage{display:none!important}body{background:#fff;color:#000}.sticker{box-shadow:none;transform:none}}
+
+/* phones: the bar hides "More free tools", so a slim strip above the page leads back to all tools (12-01) */
+.allt-strip{display:none}
+@media (max-width:700px){.allt-strip{display:flex;align-items:center;gap:6px;position:relative;z-index:60;padding:10px max(16px,env(safe-area-inset-left,0px));font-size:14px;font-weight:600;line-height:1.2;letter-spacing:normal;text-transform:none;color:inherit;text-decoration:none;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}}}}
+@media print{.allt-strip{display:none!important}}
 </style></head><body>
+<a class="allt-strip" href="https://jonathangeorgegatz.github.io/tools/">← All free tools</a>
 <header class="bar"><div class="wrap">
   <a href="index.html" class="logo" aria-label="Who Has The Kangaroo? home"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="36" cy="40" rx="15" ry="13" fill="#ff8a5c"/><circle cx="24" cy="24" r="10" fill="#ff8a5c"/><ellipse cx="19" cy="11" rx="3.5" ry="7.5" fill="#ff8a5c"/><ellipse cx="28" cy="10" rx="3.5" ry="7.5" fill="#ff8a5c"/><circle cx="22" cy="22" r="2.3" fill="#2a1f3d"/><ellipse cx="38" cy="44" rx="6.5" ry="5" fill="#ffd2bd"/></svg></a>
   <b>Who Has The Kangaroo?</b><span class="pill hide-s">runs in your own Google Sheet · this page makes no network calls</span>
